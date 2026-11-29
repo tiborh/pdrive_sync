@@ -9,6 +9,6 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "markdownlint-cli2": "0.24.1"
+    "markdownlint-cli2": "0.24.2"
   }
 }
